@@ -4,7 +4,7 @@
 
 # 🍓 Cherry 🌈
 
-**Student Developer · Creator**
+**Software Engineer | ArtMelo**
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-FFB7C5?style=flat-square)](https://ifdian.net/a/dongguacute)
 

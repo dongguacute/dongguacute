@@ -2,7 +2,7 @@
 
 <img src="https://github.com/dongguacute.png" width="100" />
 
-# 🍓 Cherry 🌈
+# Cherry💤
 
 **Software Engineer | ArtMelo**
 

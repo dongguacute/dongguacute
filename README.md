@@ -18,5 +18,5 @@
 
 ### 💌 Find Me
 
-[GitHub](https://github.com/dongguacute) · [Douyin](https://v.douyin.com/fPdV873AnKo) · [YouTube](https://www.youtube.com/@dongguacute) · [Bilibili](https://space.bilibili.com/1486590453)
+[GitHub](https://github.com/dongguacute) · [Douyin](https://v.douyin.com/fPdV873AnKo) · [YouTube](https://www.youtube.com/@CherryCutezZZ) · [Bilibili](https://space.bilibili.com/1486590453) · [X](https://x.com/CherryCutezZZ)
 

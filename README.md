@@ -8,9 +8,6 @@
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-FFB7C5?style=flat-square)](https://ifdian.net/a/dongguacute)
 
-</div>
-
----
 
 ### 🪄 Tech Stack
 

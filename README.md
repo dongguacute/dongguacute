@@ -8,23 +8,14 @@
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-FFB7C5?style=flat-square)](https://ifdian.net/a/dongguacute)
 
-
 ### 🪄 Tech Stack
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://skillicons.dev/icons?i=ts,js,python,go,vue,react,nextjs,nodejs,hono,fastapi,tailwind,postgres,redis,docker,cloudflare,git,github,linux,figma&perline=10&theme=dark"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://skillicons.dev/icons?i=ts,js,python,go,vue,react,nextjs,nodejs,hono,fastapi,tailwind,postgres,redis,docker,cloudflare,git,github,linux,figma&perline=10&theme=light"
-  />
+<p align="center">
   <img
-    src="https://skillicons.dev/icons?i=ts,js,python,go,vue,react,nextjs,nodejs,hono,fastapi,tailwind,postgres,redis,docker,cloudflare,git,github,linux,figma&perline=10&theme=light"
+    src="https://skillicons.dev/icons?i=ts,js,python,go,vue,react,nextjs,nodejs,fastapi,tailwind,vite,vitest,postgres,redis,docker,cloudflare,git,github,linux,figma&perline=10"
     alt="Tech Stack"
   />
-</picture>
+</p>
 
 ### 💌 Find Me
 

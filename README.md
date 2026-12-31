@@ -4,7 +4,7 @@
 
 # Cherry🌸
 
-**Software Engineer | ArtMelo**
+**Software Engineer [@ArtMelo](https://artmelos.com) | Indie Builder**
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-FFB7C5?style=flat-square)](https://ifdian.net/a/dongguacute)
 

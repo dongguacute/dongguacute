@@ -21,8 +21,6 @@
 
 <p align="center">
   <a href="https://github.com/dongguacute"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;
-  <a href="https://v.douyin.com/fPdV873AnKo"><img src="https://img.shields.io/badge/Douyin-161823?style=for-the-badge&logo=tiktok&logoColor=white" alt="Douyin" /></a>&nbsp;
   <a href="https://www.youtube.com/@CherryCutezZZ"><img src="https://img.shields.io/badge/YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>&nbsp;
-  <a href="https://space.bilibili.com/1486590453"><img src="https://img.shields.io/badge/Bilibili-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili" /></a>&nbsp;
   <a href="https://x.com/CherryCutezZZ"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
